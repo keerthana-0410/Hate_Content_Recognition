@@ -103,6 +103,12 @@ The Streamlit application can be deployed using [Streamlit Community Cloud](http
 4. Set `app.py` as the main application file.
 5. Click Deploy.
 
+## Live Application
+
+Try the deployed application here:
+
+https://hatecontentrecognition-fvpbhs4xm6jttbs9xknz3c.streamlit.app/
+
 ## Note
 
 This project is intended for educational purposes. Machine-learning predictions may not always be accurate and should not be treated as definitive judgments about individuals or content.
